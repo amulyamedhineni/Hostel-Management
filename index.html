@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hostel Registration</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Hostel Registration Form</h1>
+    <form action="/register" method="post">
+      <label>Name:</label><input type="text" name="name" required>
+      <label>Roll No:</label><input type="text" name="roll" required>
+      <label>Room No:</label><input type="text" name="room" required>
+      <label>Contact:</label><input type="text" name="contact" required>
+
+      <label>Gender:</label>
+      <div class="radio-group">
+        <label><input type="radio" name="gender" value="Male" required> Male</label>
+        <label><input type="radio" name="gender" value="Female"> Female</label>
+      </div>
+
+      <label>Mess Type:</label>
+      <div class="radio-group">
+        <label><input type="radio" name="mess" value="North Mess" required> North</label>
+        <label><input type="radio" name="mess" value="South Mess"> South</label>
+      </div>
+
+      <label>Room Type:</label>
+      <div class="radio-group">
+        <label><input type="radio" name="roomtype" value="AC" required> AC</label>
+        <label><input type="radio" name="roomtype" value="Non‑AC"> Non‑AC</label>
+      </div>
+
+      <label>Room Size:</label>
+      <select name="roomsize" required>
+        <option value="" disabled selected>Select size</option>
+        <option value="1 person">1 person</option>
+        <option value="2 person">2 person</option>
+        <option value="3 person">3 person</option>
+      </select>
+
+      <label>Native Place:</label><input type="text" name="native" required>
+      <label>Father's Name:</label><input type="text" name="father" required>
+      <label>Mother's Name:</label><input type="text" name="mother" required>
+      <label>Parent's Contact:</label><input type="text" name="parentcontact" required>
+
+      <input type="submit" value="Register">
+    </form>
+    <a href="/view" class="btn">View Registered Students</a>
+  </div>
+</body>
+</html>
